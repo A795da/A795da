@@ -38,7 +38,7 @@
    <pre style="font-family: 'Terminal';background: transparent !important; border: none !important; box-shadow: none !important; text-align: left; overflow: hidden; font-size: 18px; line-height: 1; margin: 0; padding: 0;">
    <strong>Currently Working on:</strong>
 
-   <em>Internship project that ı cant show yet</em>
+   <em>School Folder App (private)</em>
 
    </pre>
   </div>
