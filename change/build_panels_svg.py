@@ -28,6 +28,8 @@ INTRO = ('# I am Ada. I love Java and currently trying to learn '
 WORKING_ON_LABEL = 'Currently Working on:'
 WORKING_ON = ['graduation project']
 PROMPT = 'A795da@github'
+# shown first in the Languages row; languages found in your repos are added after these
+LANGUAGES = ['Python', 'C++', 'C', 'C#', 'Java', 'SQL']
 BUTTONS = {
     'linkedin-button.svg': '[ Connect on LinkedIn ]',
     'itchio-button.svg': '[ Connect to me on itch.io ]',
@@ -235,38 +237,65 @@ FILLS = ['#fff', 'url(#p1)', 'url(#p2)', 'url(#p3)', 'url(#p4)', 'none']
 def build_stats():
     stats, source = load_stats()
     langs = top_languages(stats['languages'])
+    # 470x264 has the GIF's aspect ratio (498x280), so side by side at 50% / 50%
+    # (README.md) the two are the same height.
     W, H, M = 470, 264, 22
     fs = 15
     cw = fs * MONO_W
     cols = int((W - 2 * M) / cw)
 
+    def mono_line(text, y, x=M):
+        return (f'<text x="{x:.1f}" y="{y}" font-family="{MONO}" font-size="{fs}" fill="{FG}" '
+                f'xml:space="preserve" style="white-space:pre" textLength="{len(text) * cw:.1f}" '
+                f'lengthAdjust="spacingAndGlyphs">{esc(text)}</text>')
+
     def row(label, value, y):
         room = cols - len(label) - 2
         if len(value) > room - 3:
             value = value[:room - 4].rstrip(', ') + '…'
-        line = f'{label} {"." * (room - len(value))} {value}'
-        return (f'<text x="{M}" y="{y}" font-family="{MONO}" font-size="{fs}" fill="{FG}" '
-                f'xml:space="preserve" style="white-space:pre" textLength="{len(line) * cw:.1f}" '
-                f'lengthAdjust="spacingAndGlyphs">{esc(line)}</text>')
+        return mono_line(f'{label} {"." * (room - len(value))} {value}', y)
+
+    def wrapped(label, items, y, step=20, max_lines=3):
+        """'. Languages: ... a, b, c,' then the rest wrapped under the first item."""
+        head = f'{label} ... '
+        width = cols - len(head)
+        lines, cur = [], ''
+        for i, item in enumerate(items):
+            piece = item + (',' if i < len(items) - 1 else '')
+            if cur and len(cur) + 1 + len(piece) > width:
+                lines.append(cur)
+                cur = piece
+            else:
+                cur = f'{cur} {piece}' if cur else piece
+        lines.append(cur)
+        if len(lines) > max_lines:  # keep the panel from overflowing
+            lines = lines[:max_lines]
+            lines[-1] = lines[-1].rstrip(',') + ' …'
+        out = [mono_line(head + lines[0], y)]
+        out += [mono_line(l, y + i * step, M + len(head) * cw) for i, l in enumerate(lines[1:], 1)]
+        return out, len(lines)
 
     parts = svg_open(W, H) + [PATTERNS]
-    y = M + 16
+    y = M + 14
     parts.append(f'<text x="{M}" y="{y}" font-family="{MONO}" font-size="{fs + 1}" '
                  f'font-weight="700" fill="{FG}">{esc(PROMPT)}</text>')
-    y += 18
+    y += 16
     parts.append(f'<text x="{M}" y="{y}" font-family="{MONO}" font-size="{fs}" fill="{DIM}">'
                  f'{"-" * len(PROMPT)}</text>')
     y += 28
     parts.append(row('. Uptime:', uptime(stats['created_at']), y))
-    y += 26
-    names = ', '.join(n for n, _ in langs if n != 'Other')
-    parts.append(row('. Languages:', names, y))
-    y += 36
+    y += 24
+    # your own list first, then any other language found in your repos (most used first)
+    found = [n for n, _ in sorted(stats['languages'].items(), key=lambda kv: -kv[1])]
+    all_langs = LANGUAGES + [n for n in found if n not in LANGUAGES]
+    lang_parts, n = wrapped('. Languages:', all_langs, y)
+    parts += lang_parts
+    y += (n - 1) * 20 + 34
     parts.append(f'<text x="{M}" y="{y}" font-family="{MONO}" font-size="13" fill="{DIM}" '
                  f'letter-spacing="2">[ TOP LANGUAGES ]</text>')
 
     # bar
-    y += 14
+    y += 12
     bar_w, bar_h, gap = W - 2 * M, 12, 3
     usable = bar_w - gap * (len(langs) - 1)
     x = M
@@ -276,7 +305,7 @@ def build_stats():
                      f'fill="{FILLS[i]}" stroke="#fff" stroke-width="1"/>')
         x += w + gap
 
-    y += bar_h + 28
+    y += bar_h + 26
     ncol = 3
     col_x, x = [], M
     for c in range(ncol):
