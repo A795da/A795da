@@ -27,7 +27,7 @@ INTRO = ('# I am Ada. I love Java and currently trying to learn '
          'different things about different topics.')
 WORKING_ON_LABEL = 'Currently Working on:'
 WORKING_ON = ['graduation project']
-PROMPT = 'ada@github'
+PROMPT = 'A795da@github'
 BUTTONS = {
     'linkedin-button.svg': '[ Connect on LinkedIn ]',
     'itchio-button.svg': '[ Connect to me on itch.io ]',
