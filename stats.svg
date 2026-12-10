@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 264" width="470" height="264">
+<rect width="470" height="264" fill="#000"/>
+<defs>
+<pattern id="p1" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M-1,1 l2,-2 M0,4 l4,-4 M3,5 l2,-2" stroke="#fff" stroke-width="1.2"/></pattern>
+<pattern id="p2" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="1.6" height="4" fill="#fff"/></pattern>
+<pattern id="p3" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff"/></pattern>
+<pattern id="p4" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0,0 L5,5 M5,0 L0,5" stroke="#fff" stroke-width="0.8"/></pattern>
+</defs>
+<text x="22" y="38" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="16" font-weight="700" fill="#fff">ada@github</text>
+<text x="22" y="56" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" fill="#9a9a9a">----------</text>
+<text x="22" y="84" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" fill="#fff" xml:space="preserve" style="white-space:pre" textLength="420.8" lengthAdjust="spacingAndGlyphs">. Uptime: ...................... 11 months, 28 days</text>
+<text x="22" y="110" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" fill="#fff" xml:space="preserve" style="white-space:pre" textLength="420.8" lengthAdjust="spacingAndGlyphs">. Languages: .... JavaScript, C#, Python, HTML, CSS</text>
+<text x="22" y="146" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="13" fill="#9a9a9a" letter-spacing="2">[ TOP LANGUAGES ]</text>
+<rect x="22.0" y="160" width="251.6" height="12" fill="#fff" stroke="#fff" stroke-width="1"/>
+<rect x="276.6" y="160" width="50.0" height="12" fill="url(#p1)" stroke="#fff" stroke-width="1"/>
+<rect x="329.6" y="160" width="42.0" height="12" fill="url(#p2)" stroke="#fff" stroke-width="1"/>
+<rect x="374.7" y="160" width="37.9" height="12" fill="url(#p3)" stroke="#fff" stroke-width="1"/>
+<rect x="415.5" y="160" width="32.5" height="12" fill="url(#p4)" stroke="#fff" stroke-width="1"/>
+<rect x="22" y="190" width="11" height="11" fill="#fff" stroke="#fff" stroke-width="1"/>
+<text x="42" y="200" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" fill="#fff">JavaScript <tspan fill="#9a9a9a">61%</tspan></text>
+<rect x="179.5" y="190" width="11" height="11" fill="url(#p1)" stroke="#fff" stroke-width="1"/>
+<text x="199.5" y="200" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" fill="#fff">C# <tspan fill="#9a9a9a">12%</tspan></text>
+<rect x="271.0" y="190" width="11" height="11" fill="url(#p2)" stroke="#fff" stroke-width="1"/>
+<text x="291.0" y="200" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" fill="#fff">Python <tspan fill="#9a9a9a">10%</tspan></text>
+<rect x="22" y="212" width="11" height="11" fill="url(#p3)" stroke="#fff" stroke-width="1"/>
+<text x="42" y="222" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" fill="#fff">HTML <tspan fill="#9a9a9a">9%</tspan></text>
+<rect x="179.5" y="212" width="11" height="11" fill="url(#p4)" stroke="#fff" stroke-width="1"/>
+<text x="199.5" y="222" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" fill="#fff">CSS <tspan fill="#9a9a9a">8%</tspan></text>
+</svg>

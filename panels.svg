@@ -1,127 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1331 363" width="1331" height="363">
-<rect x="0" y="0" width="1331" height="363" fill="#000"/>
-<text x="10.7" y="18.7" font-family="Consolas, 'Courier New', monospace" font-size="8" fill="#fff" xml:space="preserve">
-<tspan x="10.7" dy="0.00">                     –†©ÒæÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆæêðÒ§Îòc†|–     </tspan>
-<tspan x="10.7" dy="8.00">                 –©æÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆæð§ò†·  </tspan>
-<tspan x="10.7" dy="8.00">              –§ÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆê§ò|</tspan>
-<tspan x="10.7" dy="8.00">            cÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆæò–    </tspan>
-<tspan x="10.7" dy="8.00">          cÆÆÆÆÆÆÆÆÆÆÆÆÆÆæð§§§ÒðæÆÆÆÆÆÆÆÆÆÎÎæÆÆÆÆÆÆ†    </tspan>
-<tspan x="10.7" dy="8.00">        –ÆÆÆÆÆÆÆÆÆÆÆÆ©·|©ðÆÆÆÆÆÆð©|  ÎæÆÆÆÆê–  –ÒÆÆÆæ|  </tspan>
-<tspan x="10.7" dy="8.00">       òÆÆÆÆÆÆÆÆÆÆ§–cÆÆÆÆÆÆÆÆð©–        †æÆÆÆc     ·Îæc </tspan>
-<tspan x="10.7" dy="8.00">      ©ÆÆÆÆÆÆÆÆÆÒ–§ÆÆÆÆÆê†                –æÆÆ§         </tspan>
-<tspan x="10.7" dy="8.00">     cÆÆÆÆÆÆÆÆÆ©†ÆÆÆÆÒ                      ðÆÆ·        </tspan>
-<tspan x="10.7" dy="8.00">    –æÆÆÆÆÆÆÆÆ§cÆÆÆ†                        òÆÆ·        </tspan>
-<tspan x="10.7" dy="8.00">    §ÆÆÆÆÆÆÆÆÆ·ðÆò             |–          cÆÆÒ         </tspan>
-<tspan x="10.7" dy="8.00">   |ÆÆÆÆÆÆÆÆÆÆ·ò·               ©Æ§–   ·†ðÆÆÆò          </tspan>
-<tspan x="10.7" dy="8.00">   §ÆÆÆÆÆÆÆÆÆÆÎ                    cêÆÆÆÆæ©             </tspan>
-<tspan x="10.7" dy="8.00">  –ÆÆÆÆÆÆÆÆÆÆÆÆò                                        </tspan>
-<tspan x="10.7" dy="8.00">  †ÆÆÒÆÆÆÆÆÆÆÆÆÆð                               ·ò      </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆò–ÆÆÆÆÆÆÆÆÆÆÆ†                            –§       </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆÎ  ÒÆÆÆÆÆÆÆÆÆÆæ–                         ÎÆ        </tspan>
-<tspan x="10.7" dy="8.00">  cÆÆÒ ·– ©ÆÆÆÆÆÆÆÆÆÆÆ·                      ÒÆ·        </tspan>
-<tspan x="10.7" dy="8.00">  cÆÆÆ† Î–  ·òÆÆÆÆÆÆÆÆÆÆ†                   ÒÆÎ         </tspan>
-<tspan x="10.7" dy="8.00">  cÆÆÆÒ –Ò      ·cæÆÆÆÆÆÆÆæ|               §ÆÆ          </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆÆÆc òæ           ·–©êÆÆÆÆ§·          òÆÆÎ          </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆÆÆÆ| ðÆ                             |ÆÆÆ–          </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆðòÆÆ– ÆÆ·  ·§ÆÆÆÆÆÆ©                ÒÆÆð·          </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆð §ÆÆ· ÆÆc·ðæ–    ·cÆ†             òÆÆÆ©           </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆð  ÒÆÆ··ÆÆÆÆÒ        |–           ·ðÆÆÆ†           </tspan>
-<tspan x="10.7" dy="8.00">  ©ÆÆð   ÎÆÆò·êÆÆÆò                   ·ðÆÆÆÆ–           </tspan>
-<tspan x="10.7" dy="8.00">  ©ÆÆð|–  ©ÆÆð·ðÆÆÆÎ                 |ÆÆÆÆÆê·           </tspan>
-<tspan x="10.7" dy="8.00">  ©ÆÆð†Ò|  |ÆÆÆ©§ÆÆÆÆ†             ·êÆÆÆÆÆÆð·           </tspan>
-<tspan x="10.7" dy="8.00">  ©ÆÆê†ÆÒ·  ·ÆÆÆæÒÆÆÆÆÆêÎ†–···–c§êÆÆÆÆÆÆÆÆÆÒ·           </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆÆcæÆ©    ÎÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆð·           </tspan>
-<tspan x="10.7" dy="8.00">  òÆÆÆòêÆÆc    †ÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆ–           </tspan>
-<tspan x="10.7" dy="8.00">  †ÆÆÆ©ÒÆÆæ·     ÎÆÆÆÆÆÆÆÆê||ò©©©©©ò† –ÆÆÆÆÆ|           </tspan>
-<tspan x="10.7" dy="8.00">  –ÆÆÆ§©Î·cêÆÆÆÆðò–§ÆÆÆÆÆÆÆÆð–        –ÆÆÆÆÆÎ           </tspan>
-<tspan x="10.7" dy="8.00">  –ÆÆÆæ– ÒÆÆÆÆÆÆÆÆÆÆæÆÆÆÆÆÆÆÆÆ§·      ·ÒÆÆÆÆÆ·          </tspan>
-<tspan x="10.7" dy="8.00">  ·êÆÆÆ†cÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÎ      òÆÆÆÆÆò          </tspan>
-<tspan x="10.7" dy="8.00">   §ÆÆÆòêÆÆÆÆÆÆÆÒÎÎÎÎÒÆÆÆÆÆÆÆÆÆÆÆÆ©    |ÆÆÆÆÆÆ          </tspan>
-<tspan x="10.7" dy="8.00">   òÆÆÆ§ÆÆÆÆÆÆÎ        |ÒÆÆÆÆÆÆÆÆÆÆÆc  ·ðÆÆÆÆÆò         </tspan>
-<tspan x="10.7" dy="8.00">   |ÆÆÆÆÆÆÆÆÆð            ÒÆÆÆÆÆÆÆÆÆÆæ| òÆÆÆÆÆÆ·        </tspan>
-<tspan x="10.7" dy="8.00">   –ÆÆÆÆÆÆÆÆÆ·             òÆÆÆÆÆÆÆÆÆÆÆÒ|êÆÆÆÆÆæ        </tspan>
-<tspan x="10.7" dy="8.00">    ðÆÆÆÆÆÆÆÆ              †ÆÆÆÆÆÆÆÆÆÆÆÆÆæÆÆÆÆÆÆ§       </tspan>
-<tspan x="10.7" dy="8.00">    ÎÆÆÆÆÆÆÆÆ            –ÒÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆò      </tspan>
-<tspan x="10.7" dy="8.00">    cÆÆÆÆÆÆÆÆò       ÒÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆ|     </tspan>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 413" width="960" height="413">
+<rect width="960" height="413" fill="#000"/>
+<text font-family="Consolas, Menlo, 'Courier New', monospace" font-size="8.32" fill="#fff" xml:space="preserve" style="white-space:pre">
+<tspan x="20.0" y="30.7" textLength="920.0" lengthAdjust="spacingAndGlyphs">      :::    ::: :::::::::: :::        :::        ::::::::              :::     ::::    ::: :::::::::        :::       ::: :::::::::: :::        :::        ::::::::   ::::::::    :::   :::   ::::::::::</tspan>
+<tspan x="20.0" y="39.0" textLength="883.4" lengthAdjust="spacingAndGlyphs">     :+:    :+: :+:        :+:        :+:       :+:    :+:           :+: :+:   :+:+:   :+: :+:    :+:       :+:       :+: :+:        :+:        :+:       :+:    :+: :+:    :+:  :+:+: :+:+:  :+:</tspan>
+<tspan x="20.0" y="47.3" textLength="878.8" lengthAdjust="spacingAndGlyphs">    +:+    +:+ +:+        +:+        +:+       +:+    +:+          +:+   +:+  :+:+:+  +:+ +:+    +:+       +:+       +:+ +:+        +:+        +:+       +:+        +:+    +:+ +:+ +:+:+ +:+ +:+</tspan>
+<tspan x="20.0" y="55.6" textLength="897.1" lengthAdjust="spacingAndGlyphs">   +#++:++#++ +#++:++#   +#+        +#+       +#+    +:+         +#++:++#++: +#+ +:+ +#+ +#+    +:+       +#+  +:+  +#+ +#++:++#   +#+        +#+       +#+        +#+    +:+ +#+  +:+  +#+ +#++:++#</tspan>
+<tspan x="20.0" y="63.9" textLength="869.7" lengthAdjust="spacingAndGlyphs">  +#+    +#+ +#+        +#+        +#+       +#+    +#+         +#+     +#+ +#+  +#+#+# +#+    +#+       +#+ +#+#+ +#+ +#+        +#+        +#+       +#+        +#+    +#+ +#+       +#+ +#+</tspan>
+<tspan x="20.0" y="72.3" textLength="865.1" lengthAdjust="spacingAndGlyphs"> #+#    #+# #+#        #+#        #+#       #+#    #+#         #+#     #+# #+#   #+#+# #+#    #+#        #+#+# #+#+#  #+#        #+#        #+#       #+#    #+# #+#    #+# #+#       #+# #+#</tspan>
+<tspan x="20.0" y="80.6" textLength="892.5" lengthAdjust="spacingAndGlyphs">###    ### ########## ########## ########## ########          ###     ### ###    #### #########          ###   ###   ########## ########## ########## ########   ########  ###       ### ##########</tspan>
 </text>
-<a href="https://www.linkedin.com/in/ada-oyku-apaydin/" target="_blank">
-<rect x="723.8" y="184.0" width="218.4" height="45.3" fill="none" stroke="#fff" stroke-width="1.5"/>
-<text x="833.0" y="211.7" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#fff">[ Connect on LinkedIn ]</text>
-</a>
-<text x="728.5" y="261.7" font-family="Georgia, 'Times New Roman', serif" font-size="18.0" font-weight="700" fill="#fff" xml:space="preserve">
-<tspan x="728.5" dy="0.00">Currently Working on:</tspan>
+<text font-family="Consolas, Menlo, 'Courier New', monospace" font-size="7.00" fill="#fff" xml:space="preserve" style="white-space:pre">
+<tspan x="20.0" y="99.9" textLength="327.3" lengthAdjust="spacingAndGlyphs">                   –†©ÒæÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆæêðÒ§Îòc†|–</tspan>
+<tspan x="20.0" y="106.9" textLength="265.7" lengthAdjust="spacingAndGlyphs">               –©æÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆæð§ò†·</tspan>
+<tspan x="20.0" y="113.9" textLength="223.3" lengthAdjust="spacingAndGlyphs">            –§ÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆê§ò|</tspan>
+<tspan x="20.0" y="120.9" textLength="192.5" lengthAdjust="spacingAndGlyphs">          cÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆæò–</tspan>
+<tspan x="20.0" y="127.9" textLength="192.5" lengthAdjust="spacingAndGlyphs">        cÆÆÆÆÆÆÆÆÆÆÆÆÆÆæð§§§ÒðæÆÆÆÆÆÆÆÆÆÎÎæÆÆÆÆÆÆ†</tspan>
+<tspan x="20.0" y="134.9" textLength="200.2" lengthAdjust="spacingAndGlyphs">      –ÆÆÆÆÆÆÆÆÆÆÆÆ©·|©ðÆÆÆÆÆÆð©|  ÎæÆÆÆÆê–  –ÒÆÆÆæ|</tspan>
+<tspan x="20.0" y="141.9" textLength="204.1" lengthAdjust="spacingAndGlyphs">     òÆÆÆÆÆÆÆÆÆÆ§–cÆÆÆÆÆÆÆÆð©–        †æÆÆÆc     ·Îæc</tspan>
+<tspan x="20.0" y="148.9" textLength="173.3" lengthAdjust="spacingAndGlyphs">    ©ÆÆÆÆÆÆÆÆÆÒ–§ÆÆÆÆÆê†                –æÆÆ§</tspan>
+<tspan x="20.0" y="155.9" textLength="177.1" lengthAdjust="spacingAndGlyphs">   cÆÆÆÆÆÆÆÆÆ©†ÆÆÆÆÒ                      ðÆÆ·</tspan>
+<tspan x="20.0" y="162.9" textLength="177.1" lengthAdjust="spacingAndGlyphs">  –æÆÆÆÆÆÆÆÆ§cÆÆÆ†                        òÆÆ·</tspan>
+<tspan x="20.0" y="169.9" textLength="173.3" lengthAdjust="spacingAndGlyphs">  §ÆÆÆÆÆÆÆÆÆ·ðÆò             |–          cÆÆÒ</tspan>
+<tspan x="20.0" y="176.9" textLength="169.4" lengthAdjust="spacingAndGlyphs"> |ÆÆÆÆÆÆÆÆÆÆ·ò·               ©Æ§–   ·†ðÆÆÆò</tspan>
+<tspan x="20.0" y="183.9" textLength="157.9" lengthAdjust="spacingAndGlyphs"> §ÆÆÆÆÆÆÆÆÆÆÎ                    cêÆÆÆÆæ©</tspan>
+<tspan x="20.0" y="190.9" textLength="53.9" lengthAdjust="spacingAndGlyphs">–ÆÆÆÆÆÆÆÆÆÆÆÆò</tspan>
+<tspan x="20.0" y="197.9" textLength="184.8" lengthAdjust="spacingAndGlyphs">†ÆÆÒÆÆÆÆÆÆÆÆÆÆð                               ·ò</tspan>
+<tspan x="20.0" y="204.9" textLength="181.0" lengthAdjust="spacingAndGlyphs">òÆÆò–ÆÆÆÆÆÆÆÆÆÆÆ†                            –§</tspan>
+<tspan x="20.0" y="211.9" textLength="177.1" lengthAdjust="spacingAndGlyphs">òÆÆÎ  ÒÆÆÆÆÆÆÆÆÆÆæ–                         ÎÆ</tspan>
+<tspan x="20.0" y="218.9" textLength="177.1" lengthAdjust="spacingAndGlyphs">cÆÆÒ ·– ©ÆÆÆÆÆÆÆÆÆÆÆ·                      ÒÆ·</tspan>
+<tspan x="20.0" y="225.9" textLength="173.3" lengthAdjust="spacingAndGlyphs">cÆÆÆ† Î–  ·òÆÆÆÆÆÆÆÆÆÆ†                   ÒÆÎ</tspan>
+<tspan x="20.0" y="232.9" textLength="169.4" lengthAdjust="spacingAndGlyphs">cÆÆÆÒ –Ò      ·cæÆÆÆÆÆÆÆæ|               §ÆÆ</tspan>
+<tspan x="20.0" y="239.9" textLength="169.4" lengthAdjust="spacingAndGlyphs">òÆÆÆÆc òæ           ·–©êÆÆÆÆ§·          òÆÆÎ</tspan>
+<tspan x="20.0" y="246.9" textLength="169.4" lengthAdjust="spacingAndGlyphs">òÆÆÆÆÆ| ðÆ                             |ÆÆÆ–</tspan>
+<tspan x="20.0" y="253.9" textLength="169.4" lengthAdjust="spacingAndGlyphs">òÆÆðòÆÆ– ÆÆ·  ·§ÆÆÆÆÆÆ©                ÒÆÆð·</tspan>
+<tspan x="20.0" y="260.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">òÆÆð §ÆÆ· ÆÆc·ðæ–    ·cÆ†             òÆÆÆ©</tspan>
+<tspan x="20.0" y="267.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">òÆÆð  ÒÆÆ··ÆÆÆÆÒ        |–           ·ðÆÆÆ†</tspan>
+<tspan x="20.0" y="274.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">©ÆÆð   ÎÆÆò·êÆÆÆò                   ·ðÆÆÆÆ–</tspan>
+<tspan x="20.0" y="281.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">©ÆÆð|–  ©ÆÆð·ðÆÆÆÎ                 |ÆÆÆÆÆê·</tspan>
+<tspan x="20.0" y="288.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">©ÆÆð†Ò|  |ÆÆÆ©§ÆÆÆÆ†             ·êÆÆÆÆÆÆð·</tspan>
+<tspan x="20.0" y="295.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">©ÆÆê†ÆÒ·  ·ÆÆÆæÒÆÆÆÆÆêÎ†–···–c§êÆÆÆÆÆÆÆÆÆÒ·</tspan>
+<tspan x="20.0" y="302.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">òÆÆÆcæÆ©    ÎÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆð·</tspan>
+<tspan x="20.0" y="309.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">òÆÆÆòêÆÆc    †ÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆ–</tspan>
+<tspan x="20.0" y="316.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">†ÆÆÆ©ÒÆÆæ·     ÎÆÆÆÆÆÆÆÆê||ò©©©©©ò† –ÆÆÆÆÆ|</tspan>
+<tspan x="20.0" y="323.9" textLength="165.6" lengthAdjust="spacingAndGlyphs">–ÆÆÆ§©Î·cêÆÆÆÆðò–§ÆÆÆÆÆÆÆÆð–        –ÆÆÆÆÆÎ</tspan>
+<tspan x="20.0" y="330.9" textLength="169.4" lengthAdjust="spacingAndGlyphs">–ÆÆÆæ– ÒÆÆÆÆÆÆÆÆÆÆæÆÆÆÆÆÆÆÆÆ§·      ·ÒÆÆÆÆÆ·</tspan>
+<tspan x="20.0" y="337.9" textLength="169.4" lengthAdjust="spacingAndGlyphs">·êÆÆÆ†cÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÎ      òÆÆÆÆÆò</tspan>
+<tspan x="20.0" y="344.9" textLength="169.4" lengthAdjust="spacingAndGlyphs"> §ÆÆÆòêÆÆÆÆÆÆÆÒÎÎÎÎÒÆÆÆÆÆÆÆÆÆÆÆÆ©    |ÆÆÆÆÆÆ</tspan>
+<tspan x="20.0" y="351.9" textLength="173.3" lengthAdjust="spacingAndGlyphs"> òÆÆÆ§ÆÆÆÆÆÆÎ        |ÒÆÆÆÆÆÆÆÆÆÆÆc  ·ðÆÆÆÆÆò</tspan>
+<tspan x="20.0" y="358.9" textLength="177.1" lengthAdjust="spacingAndGlyphs"> |ÆÆÆÆÆÆÆÆÆð            ÒÆÆÆÆÆÆÆÆÆÆæ| òÆÆÆÆÆÆ·</tspan>
+<tspan x="20.0" y="365.9" textLength="177.1" lengthAdjust="spacingAndGlyphs"> –ÆÆÆÆÆÆÆÆÆ·             òÆÆÆÆÆÆÆÆÆÆÆÒ|êÆÆÆÆÆæ</tspan>
+<tspan x="20.0" y="372.9" textLength="181.0" lengthAdjust="spacingAndGlyphs">  ðÆÆÆÆÆÆÆÆ              †ÆÆÆÆÆÆÆÆÆÆÆÆÆæÆÆÆÆÆÆ§</tspan>
+<tspan x="20.0" y="379.9" textLength="184.8" lengthAdjust="spacingAndGlyphs">  ÎÆÆÆÆÆÆÆÆ            –ÒÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆò</tspan>
+<tspan x="20.0" y="386.9" textLength="188.7" lengthAdjust="spacingAndGlyphs">  cÆÆÆÆÆÆÆÆò       ÒÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆ|</tspan>
 </text>
-<text x="728.5" y="297.7" font-family="Georgia, 'Times New Roman', serif" font-size="18.0" font-style="italic" fill="#fff" xml:space="preserve">
-<tspan x="728.5" dy="0.00">School Folder App (private)</tspan>
+<text font-family="Consolas, Menlo, 'Courier New', monospace" font-size="7.00" fill="#fff" xml:space="preserve" style="white-space:pre">
+<tspan x="628.1" y="95.9" textLength="311.9" lengthAdjust="spacingAndGlyphs">                                                    ´ªƒùûZµeqÆÆÆ#ç,¬•¬¡—· DÉÆÆÆ0…</tspan>
+<tspan x="628.1" y="102.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                       ´–†¢hEÑÆÑ¶I’     ,gÆÆÆÆÍ…</tspan>
+<tspan x="628.1" y="109.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                            ´¬ÏÚËÆÙí’   eÈÆÆÆÆ3…</tspan>
+<tspan x="628.1" y="116.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                *SNÆš¬´^¶ÆÆÆÆÆÌ…</tspan>
+<tspan x="628.1" y="123.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                  ògÆÅ@U#ÆÆÆÆÆC…</tspan>
+<tspan x="628.1" y="130.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                   óŽÆÆÆÆÆÆÆÆÆs·</tspan>
+<tspan x="628.1" y="137.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                   ¨§ÉÆÆÆÆÆÆÆÆ¢·</tspan>
+<tspan x="628.1" y="144.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                    ½ÐÆÆÆÆÆÆÆÆ‰·</tspan>
+<tspan x="628.1" y="151.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                    ªëÆÆÆÆÆÆÆÆ½·</tspan>
+<tspan x="628.1" y="158.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                    °ÞÆÆÆÆÆÆÆÆ¼·</tspan>
+<tspan x="628.1" y="165.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                    ÌRÆÆÆÆÆÆÆÆ‡·</tspan>
+<tspan x="628.1" y="172.9" textLength="311.9" lengthAdjust="spacingAndGlyphs">                                                                   &lt;.pþWÆÆÆÆÆÆÆƒ·</tspan>
+<tspan x="628.1" y="179.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                  ,¶Ø@ëŒÆÆÆÆÆÆ%¨</tspan>
+<tspan x="628.1" y="186.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                 íANI¦GÆÆÆÆÆÆÆo¨</tspan>
+<tspan x="628.1" y="193.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                                uêAí…sÀÆÆÆÆÆÆÆj¨</tspan>
+<tspan x="628.1" y="200.9" textLength="308.0" lengthAdjust="spacingAndGlyphs">                                                              ‘úÁÞ»´·ÝMÆÆÆÆÆÆÆ7´</tspan>
+<tspan x="628.1" y="207.9" textLength="304.2" lengthAdjust="spacingAndGlyphs">                                                             ,bQy„  ƒqÆÆÆÆÆÆÆB!</tspan>
+<tspan x="628.1" y="214.9" textLength="304.2" lengthAdjust="spacingAndGlyphs">                                                           ¸½ŠŽI…  ³ÞŒÆÆÆÆÆÆÆd°</tspan>
+<tspan x="628.1" y="221.9" textLength="304.2" lengthAdjust="spacingAndGlyphs">                                                          ºžÉä¬   ‚äMÆÆÆÆÆÆÆÆ0‚</tspan>
+<tspan x="628.1" y="228.9" textLength="304.2" lengthAdjust="spacingAndGlyphs">                                                        `nEB@…   ·ûÉÆÆÆÆÆÆÆÆW•´</tspan>
+<tspan x="628.1" y="235.9" textLength="296.5" lengthAdjust="spacingAndGlyphs">                                                       ¬ûÈk„    ÝMÆÆÆÆÆÆÆÆÆw‚</tspan>
+<tspan x="628.1" y="242.9" textLength="296.5" lengthAdjust="spacingAndGlyphs">                                                     ‚nŽpj¸    ïðŒÆÆÆÆÆÆÆÆÆdº</tspan>
+<tspan x="628.1" y="249.9" textLength="296.5" lengthAdjust="spacingAndGlyphs">                                                   ´{ÒBS¦    ˆsœÆÆÆÆÆÆÆÆÆÆŠ+´</tspan>
+<tspan x="628.1" y="256.9" textLength="292.6" lengthAdjust="spacingAndGlyphs">                                                  ²4BGí    `*ÖŒÆÆÆÆÆÆÆÆÆÆp,¨</tspan>
+<tspan x="628.1" y="263.9" textLength="284.9" lengthAdjust="spacingAndGlyphs">                          ``                    ¸ïøþù¨    ºyÉÆÆÆÆÆÆÆÆÆÆÆdª</tspan>
+<tspan x="628.1" y="270.9" textLength="281.1" lengthAdjust="spacingAndGlyphs">                          :“·                 `³6MF°    ’fØÆÆÆÆÆÆÆÆÆÆÆÂ‰‚</tspan>
+<tspan x="628.1" y="277.9" textLength="277.2" lengthAdjust="spacingAndGlyphs">                          :í’                ’‡Èßv´   ªUÉÆÆÆÆÆÆÆÆÆÆÆÆ4–`</tspan>
+<tspan x="628.1" y="284.9" textLength="288.8" lengthAdjust="spacingAndGlyphs">                          :ù;              ´•G#µ°  ˆoâÃÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆØR¶ƒ‚</tspan>
+<tspan x="628.1" y="291.9" textLength="292.6" lengthAdjust="spacingAndGlyphs">                          :Þ”             –xÅÞ, ·+§œÆÆÆÆÆÆÆÆÆÆÆÆÆÉÁøûµ®pÈÆõ¹</tspan>
+<tspan x="628.1" y="298.9" textLength="292.6" lengthAdjust="spacingAndGlyphs">                          :Ôi´          …vãŽn·”Í8ÆÆÆÆÆÆÆÆÆÆÆÆœÝí:       =Kë„</tspan>
+<tspan x="628.1" y="305.9" textLength="292.6" lengthAdjust="spacingAndGlyphs">                          ’Š™…        `~eQ®“vZÆÆÆÆÆÆÆÆÆÆÆÆ#dj…         ·U#s‚</tspan>
+<tspan x="628.1" y="312.9" textLength="288.8" lengthAdjust="spacingAndGlyphs">                          ‘ÔA:       ·cWq¼ÍØÆÆÆÆÆÆÆÆÆÆÆÉên…           ‚6â}·</tspan>
+<tspan x="628.1" y="319.9" textLength="281.1" lengthAdjust="spacingAndGlyphs">                          ‘ÔÆ×´     ’äËñkÆÆÆÆÆÆÆÆÆÆÆÆØe:             “Þoˆ</tspan>
+<tspan x="628.1" y="326.9" textLength="273.4" lengthAdjust="spacingAndGlyphs">                          ‘ÔÆù¸    ×#B€ÉÆÆÆÆÆÆÆÆÆÆÑè¿‘               ˆ¨</tspan>
+<tspan x="628.1" y="333.9" textLength="196.4" lengthAdjust="spacingAndGlyphs">                          ‚ÔÆp‘   wÉÆŒÆÆÆÆÆÆÆÆÆÆRú¬</tspan>
+<tspan x="628.1" y="340.9" textLength="292.6" lengthAdjust="spacingAndGlyphs">                          ’€ÑÆ‡…‘bÆÆÆÆÆÆÆÆÆÆÆÈÙîˆ               `·^îwxyy4n³´</tspan>
+<tspan x="628.1" y="347.9" textLength="273.4" lengthAdjust="spacingAndGlyphs">                ·,C±ƒ¬’   ˆßÑÆÆßÉÆÆÆÆÆÆÆÆÆÑRa¯  `¨’^,¿ï=&gt;&gt;ƒ3ÍaäRÁÞe5t–`</tspan>
+<tspan x="628.1" y="354.9" textLength="246.4" lengthAdjust="spacingAndGlyphs">’“;          ¸¬xÀßt‚      …pÑÆÆÆÆÆÆÆÆÆÆÆØÔ9&gt;t§ÄÆŒNê#ÉBNWÆÆÆBpFƒ‚</tspan>
+<tspan x="628.1" y="361.9" textLength="250.3" lengthAdjust="spacingAndGlyphs">  “v/‘     `*8Æ#j¨        ·ãÑÆÆÆÆÆÆÆÆÆÆÆÆÆÆØÁqÝv§ÈÄ$Ì0ÈMÁž÷   ’›…</tspan>
+<tspan x="628.1" y="368.9" textLength="254.1" lengthAdjust="spacingAndGlyphs">   `~fO‚   óHÆÆV’         ¨ãÑÆÆÆÆÆÆÆÆÆÆÆÆA,¯UWÉ¶,’ïÐØÈõ’·      Ì5¡</tspan>
+<tspan x="628.1" y="375.9" textLength="261.8" lengthAdjust="spacingAndGlyphs">     ¨¦ŸÛs¨fØÆÆa;         ´âÑÆÆÆÆÆÆÆÆÑ8/³3œWä÷‚ˆzRØ¥¬‚          ‰Üî…</tspan>
+<tspan x="628.1" y="382.9" textLength="265.7" lengthAdjust="spacingAndGlyphs">       …*ÒŽÀÑÆÆÂ¢‚         ¶ŒÆÆÆÆÆÆØà¬:&amp;ÀÔj; ¸ìßQš•              ¢q0‹</tspan>
+<tspan x="628.1" y="389.9" textLength="269.5" lengthAdjust="spacingAndGlyphs">         ˆƒpÆÆÆÆŒà!`       ðŒÆÆÆÆÆWc¨.ãKò¨  –žÉøi                 5Áù¹</tspan>
 </text>
-<text x="875.0" y="15.0" font-family="Consolas, 'Courier New', monospace" font-size="8" fill="#fff" xml:space="preserve">
-<tspan x="875.0" dy="0.00">                                                                      ´ªƒùûZµeqÆÆÆ#ç,¬•¬¡—· DÉÆÆÆ0…  </tspan>
-<tspan x="875.0" dy="8.00">                                                                         ´–†¢hEÑÆÑ¶I’     ,gÆÆÆÆÍ…  </tspan>
-<tspan x="875.0" dy="8.00">                                                                              ´¬ÏÚËÆÙí’   eÈÆÆÆÆ3…  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                  *SNÆš¬´^¶ÆÆÆÆÆÌ…  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                    ògÆÅ@U#ÆÆÆÆÆC…  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                     óŽÆÆÆÆÆÆÆÆÆs·  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                     ¨§ÉÆÆÆÆÆÆÆÆ¢·  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                      ½ÐÆÆÆÆÆÆÆÆ‰·  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                      ªëÆÆÆÆÆÆÆÆ½·  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                      °ÞÆÆÆÆÆÆÆÆ¼·  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                      ÌRÆÆÆÆÆÆÆÆ‡·  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                     &lt;.pþWÆÆÆÆÆÆÆƒ·  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                    ,¶Ø@ëŒÆÆÆÆÆÆ%¨  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                   íANI¦GÆÆÆÆÆÆÆo¨  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                  uêAí…sÀÆÆÆÆÆÆÆj¨  </tspan>
-<tspan x="875.0" dy="8.00">                                                                                ‘úÁÞ»´·ÝMÆÆÆÆÆÆÆ7´  </tspan>
-<tspan x="875.0" dy="8.00">                                                                               ,bQy„  ƒqÆÆÆÆÆÆÆB!   </tspan>
-<tspan x="875.0" dy="8.00">                                                                             ¸½ŠŽI…  ³ÞŒÆÆÆÆÆÆÆd°   </tspan>
-<tspan x="875.0" dy="8.00">                                                                            ºžÉä¬   ‚äMÆÆÆÆÆÆÆÆ0‚   </tspan>
-<tspan x="875.0" dy="8.00">                                                                          `nEB@…   ·ûÉÆÆÆÆÆÆÆÆW•´   </tspan>
-<tspan x="875.0" dy="8.00">                                                                         ¬ûÈk„    ÝMÆÆÆÆÆÆÆÆÆw‚    </tspan>
-<tspan x="875.0" dy="8.00">                                                                       ‚nŽpj¸    ïðŒÆÆÆÆÆÆÆÆÆdº     </tspan>
-<tspan x="875.0" dy="8.00">                                                                     ´{ÒBS¦    ˆsœÆÆÆÆÆÆÆÆÆÆŠ+´     </tspan>
-<tspan x="875.0" dy="8.00">                                                                    ²4BGí    `*ÖŒÆÆÆÆÆÆÆÆÆÆp,¨      </tspan>
-<tspan x="875.0" dy="8.00">                                            ``                    ¸ïøþù¨    ºyÉÆÆÆÆÆÆÆÆÆÆÆdª        </tspan>
-<tspan x="875.0" dy="8.00">                                            :“·                 `³6MF°    ’fØÆÆÆÆÆÆÆÆÆÆÆÂ‰‚         </tspan>
-<tspan x="875.0" dy="8.00">                                            :í’                ’‡Èßv´   ªUÉÆÆÆÆÆÆÆÆÆÆÆÆ4–`          </tspan>
-<tspan x="875.0" dy="8.00">                                            :ù;              ´•G#µ°  ˆoâÃÆÆÆÆÆÆÆÆÆÆÆÆÆÆÆØR¶ƒ‚       </tspan>
-<tspan x="875.0" dy="8.00">                                            :Þ”             –xÅÞ, ·+§œÆÆÆÆÆÆÆÆÆÆÆÆÆÉÁøûµ®pÈÆõ¹      </tspan>
-<tspan x="875.0" dy="8.00">                                            :Ôi´          …vãŽn·”Í8ÆÆÆÆÆÆÆÆÆÆÆÆœÝí:       =Kë„      </tspan>
-<tspan x="875.0" dy="8.00">                                            ’Š™…        `~eQ®“vZÆÆÆÆÆÆÆÆÆÆÆÆ#dj…         ·U#s‚      </tspan>
-<tspan x="875.0" dy="8.00">                                            ‘ÔA:       ·cWq¼ÍØÆÆÆÆÆÆÆÆÆÆÆÉên…           ‚6â}·       </tspan>
-<tspan x="875.0" dy="8.00">                                            ‘ÔÆ×´     ’äËñkÆÆÆÆÆÆÆÆÆÆÆÆØe:             “Þoˆ         </tspan>
-<tspan x="875.0" dy="8.00">                                            ‘ÔÆù¸    ×#B€ÉÆÆÆÆÆÆÆÆÆÆÑè¿‘               ˆ¨           </tspan>
-<tspan x="875.0" dy="8.00">                                            ‚ÔÆp‘   wÉÆŒÆÆÆÆÆÆÆÆÆÆRú¬                               </tspan>
-<tspan x="875.0" dy="8.00">                                            ’€ÑÆ‡…‘bÆÆÆÆÆÆÆÆÆÆÆÈÙîˆ               `·^îwxyy4n³´      </tspan>
-<tspan x="875.0" dy="8.00">                                  ·,C±ƒ¬’   ˆßÑÆÆßÉÆÆÆÆÆÆÆÆÆÑRa¯  `¨’^,¿ï=&gt;&gt;ƒ3ÍaäRÁÞe5t–`           </tspan>
-<tspan x="875.0" dy="8.00">                  ’“;          ¸¬xÀßt‚      …pÑÆÆÆÆÆÆÆÆÆÆÆØÔ9&gt;t§ÄÆŒNê#ÉBNWÆÆÆBpFƒ‚                  </tspan>
-<tspan x="875.0" dy="8.00">                    “v/‘     `*8Æ#j¨        ·ãÑÆÆÆÆÆÆÆÆÆÆÆÆÆÆØÁqÝv§ÈÄ$Ì0ÈMÁž÷   ’›…                 </tspan>
-<tspan x="875.0" dy="8.00">                     `~fO‚   óHÆÆV’         ¨ãÑÆÆÆÆÆÆÆÆÆÆÆÆA,¯UWÉ¶,’ïÐØÈõ’·      Ì5¡                </tspan>
-<tspan x="875.0" dy="8.00">                       ¨¦ŸÛs¨fØÆÆa;         ´âÑÆÆÆÆÆÆÆÆÑ8/³3œWä÷‚ˆzRØ¥¬‚          ‰Üî…              </tspan>
-<tspan x="875.0" dy="8.00">                         …*ÒŽÀÑÆÆÂ¢‚         ¶ŒÆÆÆÆÆÆØà¬:&amp;ÀÔj; ¸ìßQš•              ¢q0‹    </tspan>
-<tspan x="875.0" dy="8.00">                           ˆƒpÆÆÆÆŒà!`       ðŒÆÆÆÆÆWc¨.ãKò¨  –žÉøi                 5Áù¹            </tspan>
+<text x="580" y="132.3" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#fff"># I am Ada. I love Java and currently trying to</text>
+<text x="580" y="160.3" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#fff">learn different things about different topics.</text>
+<text font-family="Consolas, Menlo, 'Courier New', monospace" font-size="9.50" fill="#fff" xml:space="preserve" style="white-space:pre">
+<tspan x="317.4" y="205.9" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣾⠄⠀⠀⠀⣠⡶⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="317.4" y="215.4" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⣠⢤⠀⢤⠹⡌⠃⠀⠂⠀⠀⠀⠀⠀⠀⣠⠃⠘⣇⠀⠀⠁⠈⠚⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="317.4" y="224.9" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠳⠼⠃⠢⠦⠙⠙⠀⠀⠀⠀⠀⢀⣤⠖⡧⠐⠚⠙⠳⠤⢀⢀⢀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="317.4" y="234.4" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠀⢠⣄⣄⡀⠀⠀⠀⠀⠀⠈⠁⠀⠀⠀⠀⢠⣾⠫⠇⠀⠀⠰⠒⠂⠀⠀⠈⠒⣭⣿⡧⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="317.4" y="243.9" textLength="327.3" lengthAdjust="spacingAndGlyphs">⣼⡅⠐⠐⠻⠶⠶⠖⠋⣉⡿⠃⠀⠀⠀⠀⠹⢿⣇⣆⣀⣠⡀⠔⢾⣿⠋⠈⠙⢝⣾⠿⢹⣟⢶⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="317.4" y="253.4" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠙⢧⡀⠀⠄⢠⣆⣌⢸⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⢆⠀⢱⠀⠀⠀⠀⠈⠀⠀⠉⢺⠿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="317.4" y="262.9" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠀⠀⠙⣇⢀⠀⠉⠳⠷⣿⣦⣤⣴⣶⡄⠀⣀⠀⠀⡀⣠⣄⣀⣀⡙⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠉⠘⠓⣀⠤⣤⡀⠀⠀⢀⠀⣀</tspan>
+<tspan x="317.4" y="272.4" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⡏⠘⣻⣷⠶⠶⣲⣬⣬⣥⣤⠄⣀⣤⠼⠟⠋⠉⠁⠀⠉⠉⠟⠛⠻⢶⣤⡀⠀⠀⠀⡀⢤⣄⠀⠀⠉⠚⠛⠓⠒⠟⠋⠀</tspan>
+<tspan x="317.4" y="281.9" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⣿⣷⠋⠀⠀⠀⠀⠀⠙⠛⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠛⠢⡀⠀⠙⠙⠊⠠⠲⣢⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="317.4" y="291.4" textLength="327.3" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠈⣁⡀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠑⠀⠀⠀⠀⠤⠳⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="317.4" y="300.9" textLength="271.6" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠑⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
 </text>
-<text x="265.0" y="53.0" font-family="Consolas, 'Courier New', monospace" font-size="8" fill="#fff" xml:space="preserve">
-<tspan x="265.0" dy="0.00">      :::    ::: :::::::::: :::        :::        ::::::::              :::     ::::    ::: :::::::::        :::       ::: :::::::::: :::        :::        ::::::::   ::::::::    :::   :::   :::::::::: </tspan>
-<tspan x="265.0" dy="8.00">     :+:    :+: :+:        :+:        :+:       :+:    :+:           :+: :+:   :+:+:   :+: :+:    :+:       :+:       :+: :+:        :+:        :+:       :+:    :+: :+:    :+:  :+:+: :+:+:  :+:         </tspan>
-<tspan x="265.0" dy="8.00">    +:+    +:+ +:+        +:+        +:+       +:+    +:+          +:+   +:+  :+:+:+  +:+ +:+    +:+       +:+       +:+ +:+        +:+        +:+       +:+        +:+    +:+ +:+ +:+:+ +:+ +:+          </tspan>
-<tspan x="265.0" dy="8.00">   +#++:++#++ +#++:++#   +#+        +#+       +#+    +:+         +#++:++#++: +#+ +:+ +#+ +#+    +:+       +#+  +:+  +#+ +#++:++#   +#+        +#+       +#+        +#+    +:+ +#+  +:+  +#+ +#++:++#      </tspan>
-<tspan x="265.0" dy="8.00">  +#+    +#+ +#+        +#+        +#+       +#+    +#+         +#+     +#+ +#+  +#+#+# +#+    +#+       +#+ +#+#+ +#+ +#+        +#+        +#+       +#+        +#+    +#+ +#+       +#+ +#+            </tspan>
-<tspan x="265.0" dy="8.00"> #+#    #+# #+#        #+#        #+#       #+#    #+#         #+#     #+# #+#   #+#+# #+#    #+#        #+#+# #+#+#  #+#        #+#        #+#       #+#    #+# #+#    #+# #+#       #+# #+#             </tspan>
-<tspan x="265.0" dy="8.00">###    ### ########## ########## ########## ########          ###     ### ###    #### #########          ###   ###   ########## ########## ########## ########   ########  ###       ### ##########       </tspan>
-</text>
-<text x="245.0" y="143.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#fff" xml:space="preserve">
-<tspan x="245.0" dy="0.00">  # I am Ada, software engineering student. I love Java and currently trying to learnd different things about different topics.   </tspan>
-</text>
-<text x="265.0" y="197.0" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#fff" xml:space="preserve">
-<tspan x="265.0" dy="0.00">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣾⠄⠀⠀⠀⣠⡶⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="265.0" dy="12.00">⠀⠀⠀⠀⠀⠀⣠⢤⠀⢤⠹⡌⠃⠀⠂⠀⠀⠀⠀⠀⠀⣠⠃⠘⣇⠀⠀⠁⠈⠚⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="265.0" dy="12.00">⠀⠀⠀⠀⠀⠀⠳⠼⠃⠢⠦⠙⠙⠀⠀⠀⠀⠀⢀⣤⠖⡧⠐⠚⠙⠳⠤⢀⢀⢀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="265.0" dy="12.00">⠀⢠⣄⣄⡀⠀⠀⠀⠀⠀⠈⠁⠀⠀⠀⠀⢠⣾⠫⠇⠀⠀⠰⠒⠂⠀⠀⠈⠒⣭⣿⡧⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="265.0" dy="12.00">⣼⡅⠐⠐⠻⠶⠶⠖⠋⣉⡿⠃⠀⠀⠀⠀⠹⢿⣇⣆⣀⣠⡀⠔⢾⣿⠋⠈⠙⢝⣾⠿⢹⣟⢶⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="265.0" dy="12.00">⠙⢧⡀⠀⠄⢠⣆⣌⢸⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⢆⠀⢱⠀⠀⠀⠀⠈⠀⠀⠉⢺⠿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="265.0" dy="12.00">⠀⠀⠙⣇⢀⠀⠉⠳⠷⣿⣦⣤⣴⣶⡄⠀⣀⠀⠀⡀⣠⣄⣀⣀⡙⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠉⠘⠓⣀⠤⣤⡀⠀⠀⢀⠀⣀</tspan>
-<tspan x="265.0" dy="12.00">⠀⠀⠀⡏⠘⣻⣷⠶⠶⣲⣬⣬⣥⣤⠄⣀⣤⠼⠟⠋⠉⠁⠀⠉⠉⠟⠛⠻⢶⣤⡀⠀⠀⠀⡀⢤⣄⠀⠀⠉⠚⠛⠓⠒⠟⠋⠀</tspan>
-<tspan x="265.0" dy="12.00">⠀⠀⠀⣿⣷⠋⠀⠀⠀⠀⠀⠙⠛⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠛⠢⡀⠀⠙⠙⠊⠠⠲⣢⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="265.0" dy="12.00">⠀⠀⠀⠈⣁⡀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠑⠀⠀⠀⠀⠤⠳⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="265.0" dy="12.00">⠀⠀⠀⠀⠑⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-</text>
+<text x="240" y="338.2" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#fff">Currently Working on:</text>
+<text x="240" y="366.2" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#fff">graduation project</text>
 </svg>
